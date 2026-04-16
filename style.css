@@ -1,0 +1,73 @@
+*{
+    margin :0px;
+    padding:0px;
+    font-family: cursive;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 100vh;
+    width  :100%;
+    background: rgb(73, 158, 73);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero{
+    height: 89%;
+    width: 89%;
+    background: white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.heroChild{
+    height: 80px;
+    background: rgb(93, 214, 93);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.box{
+     height :10%;
+     background-color: white;
+     width: 30px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+.element{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap :5px;
+}
+
+.secondHero{
+    width: 100%;
+    height: calc(100% - 80px);
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.bubble{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(80, 192, 80);
+    padding: 5px;
+    cursor: pointer;
+    margin:10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bubble:hover{
+    background: rgb(29, 99, 29);
+}
